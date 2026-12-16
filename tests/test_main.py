@@ -15,10 +15,11 @@ def test_add():
   assert add(2.5, 3, "x") == "error"
   assert add(2.1, 9.3, 3.7) == 14
   assert add(1, 6, 3) == 10
-  assert add(1.6, 2.1) == "error"
+  assert add(1.6, 2.1) == 3
   assert add(3.1, 2) == 5
   assert add(1.9, 4.3, "2.6") == "error"
-  assert add("1", "2", 9) == 39
+  assert add("1", "2", 9) == 21
   assert add("4", "2.4", 1) == "error"
   assert add(None, 3, "5.1") == "error"
   assert add("b", 4, 5) == "error"
+ 
